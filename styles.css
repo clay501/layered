@@ -2109,7 +2109,6 @@ main > .where-now .where-now-head .v2-body {
     -webkit-mask: var(--stroke) center / 100% 100% no-repeat; mask: var(--stroke) center / 100% 100% no-repeat; transition: transform 0.25s ease;
   }
   .site-nav .nav-link:hover::after, .site-nav .nav-link:focus-visible::after { transform: scaleY(1.7); }
-  .page-home .site-nav .nav-book { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .site-nav .nav-link::after { transition: none; } }
 
