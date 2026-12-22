@@ -62,9 +62,9 @@ a:focus-visible, button:focus-visible {
   color: var(--ink);
 }
 .lockup img { display: block; height: 43.6px; width: auto; }
-/* The lockup is the outlined brand file (assets/layered-health-lockup.svg):
-   mark as tall as the text block, gap = cap height of HEALTH,
-   PSYCHOTHERAPY tracked to end flush with HEALTH. */
+/* The lockup is the outlined brand file (assets/layered-psychotherapy-lockup.svg):
+   mark as tall as the text block, PSYCHOTHERAPY tracked to end flush with LAYERED.
+   Its sizes per screen width are set at the end of this file. */
 .site-nav { display: flex; gap: clamp(20px, 3vw, 40px); }
 .site-nav a {
   font-weight: 800;
@@ -2060,3 +2060,18 @@ main > .where-now .where-now-head .v2-body {
 @media (max-width: 480px) { .next-card-actions .next-card-btn { white-space: normal; } }
 @media (max-width: 720px) { .hero-buttons .hero-cta { white-space: nowrap; } }
 .next-card-btn.next-card-btn-out:not(.next-card-btn-quiet)::after { content: "↗"; transform: none; }
+
+/* ===================== Layered Psychotherapy lockup (5.5:1, wider than the old one) ===================== */
+.lockup img { height: 40px; width: auto; }
+@media (min-width: 721px) and (max-width: 860px) { .site-header .lockup img { height: 37px; } }
+@media (max-width: 720px) {
+  /* as wide as the row allows beside the button and menu, up to 164px */
+  .site-header .lockup { flex: 0 1 auto; width: clamp(88px, calc(100vw - 240px), 164px); }
+  .site-header .lockup img { width: 100%; height: auto; }
+  .site-footer .lockup img { height: 36px; }
+}
+/* Tablets and small laptops: the footer logo gets its own row, so the link columns can't squeeze it away */
+@media (min-width: 721px) and (max-width: 1279px) {
+  .footer-grid { grid-template-columns: auto auto 1fr; }
+  .footer-grid > .lockup { grid-column: 1 / -1; justify-self: start; }
+}
