@@ -1,9 +1,9 @@
-# Layered Health (v3: video hero)
+# Layered Psychotherapy (v3: video hero)
 
 A fuller home page: moving hero layers, a story told section by section, a sticky header with About and Contact Clay buttons, a looping video in the Why section, and sections that stack like sheets.
 
 
-Website for Layered Health Psychotherapy, a sister identity to Seen/Unfold. Built in the Layered Health brand: warm limestone ground, stacked borderless layers, Unbounded Black headlines and Inter.
+Website for Layered Psychotherapy, a sister identity to Seen/Unfold. Built in the Layered Health brand system: warm limestone ground, stacked borderless layers, Unbounded Black headlines and Inter.
 
 ## Files
 
