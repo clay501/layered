@@ -2099,7 +2099,7 @@ main > .where-now .where-now-head .v2-body {
 @media (prefers-reduced-motion: reduce) { .site-header::after { animation: none; } }
 
 /* Menu: a painted stroke under each link, one layer color each */
-.nav-rose { --c: var(--rose); } .nav-slate { --c: var(--slate); } .nav-sage { --c: var(--sage); } .nav-ink { --c: var(--ink); }
+.nav-rose { --c: var(--rose); } .nav-slate { --c: var(--slate); } .nav-sage { --c: var(--sage); } .nav-ink { --c: var(--ink-muted); } .nav-book { --c: var(--ink); }
 .site-nav .nav-links .nav-menu-book { display: none; }
 @media (min-width: 721px) {
   .site-header .site-nav { gap: clamp(20px, 2.4vw, 34px); margin-right: 0; }
