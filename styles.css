@@ -2230,8 +2230,13 @@ main > [data-layer] .eyebrow::after, .page-offer .eyebrow::after {
 @media (min-width: 721px) { .page-about .intro .lede { max-width: min(60ch, calc(55vw - var(--gutter))); } }
 @media (min-width: 721px) and (max-width: 1100px) { .page-about .bg-layers.colored { width: 38vw; } }
 
-/* "Where Clay sees clients now" intro: two even lines */
-@media (min-width: 800px) { .now-line { display: block; white-space: nowrap; } main > .where-now .where-now-head { max-width: none; } main > .where-now .where-now-head .v2-body { max-width: none; } }
+/* "Where Clay sees clients now" intro: a section headline, on two even lines where there's room */
+main > .where-now .where-now-head, main > .where-now .where-now-head .v2-body { max-width: none; white-space: normal; }
+main > .where-now .where-now-head .v2-body { font-size: var(--h2-v2); line-height: 1.08; letter-spacing: -0.015em; }
+@media (min-width: 800px) {
+  .now-line { display: block; white-space: nowrap; }
+  main > .where-now .where-now-head .v2-body { font-size: min(var(--h2-v2), 2.9vw); } /* the longest line always fits */
+}
 
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
