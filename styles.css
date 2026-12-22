@@ -2230,5 +2230,8 @@ main > [data-layer] .eyebrow::after, .page-offer .eyebrow::after {
 @media (min-width: 721px) { .page-about .intro .lede { max-width: min(60ch, calc(55vw - var(--gutter))); } }
 @media (min-width: 721px) and (max-width: 1100px) { .page-about .bg-layers.colored { width: 38vw; } }
 
+/* "Where Clay sees clients now" intro: two even lines */
+@media (min-width: 800px) { .now-line { display: block; white-space: nowrap; } main > .where-now .where-now-head { max-width: none; } main > .where-now .where-now-head .v2-body { max-width: none; } }
+
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
