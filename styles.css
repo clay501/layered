@@ -2255,5 +2255,18 @@ main > .v2-section.privacy::before { display: none; }
 .privacy-copy .v2-body { max-width: none; margin: 20px 0 0; }
 .privacy-date { margin: 28px 0 0; font-size: 15px; color: var(--ink-muted); }
 
+/* Who we serve: what we help with, bulleted in two columns with painted dots */
+.who-help { order: 5; margin-top: 26px; max-width: 62ch; }
+.who-help-title { margin: 0; font-size: var(--text-v2); line-height: 1.5; font-weight: 800; }
+.who-help-list { list-style: none; margin: 10px 0 0; padding: 0; columns: 2; column-gap: 28px; font-size: var(--text-v2); line-height: 1.5; }
+.who-help-list li { position: relative; padding: 5px 0 5px 28px; break-inside: avoid; }
+.who-help-list li::before {
+  content: ""; position: absolute; left: 0; top: calc(5px + 0.75em - 4px); width: 18px; height: 8px; background: var(--slate);
+  -webkit-mask: var(--stroke) center / 100% 100% no-repeat; mask: var(--stroke) center / 100% 100% no-repeat;
+}
+.who-help-list li:nth-child(3n + 1)::before { background: var(--rose); }
+.who-help-list li:nth-child(3n)::before { background: var(--sage); }
+@media (max-width: 400px) { .who-help-list { column-gap: 14px; } .who-help-list li { padding-left: 25px; } }
+
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
