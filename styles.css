@@ -2245,5 +2245,15 @@ main > .where-now .where-now-head .v2-body { font-size: var(--h2-v2); line-heigh
 .footer-crisis { margin: 28px 0 0; padding-top: 20px; border-top: 1px solid var(--hairline); font-size: 15px; line-height: 1.6; color: var(--ink); max-width: none; }
 .footer-crisis a { display: inline-block; padding: 4px 0; font-weight: 800; color: var(--ink); }
 
+/* Cost note, privacy page */
+.next-card-sub { margin: 18px 0 0; font-size: 1rem; line-height: 1.4; font-weight: 800; }
+.next-card-sub + p { margin-top: 4px; }
+.updates-note a { color: var(--ink); font-weight: 700; }
+main > .v2-section.privacy { background: var(--surface); padding: 72px var(--gutter) calc(72px + var(--sheet-r)); }
+main > .v2-section.privacy::before { display: none; }
+.privacy-copy { max-width: 68ch; margin: 0 auto; }
+.privacy-copy .v2-body { max-width: none; margin: 20px 0 0; }
+.privacy-date { margin: 28px 0 0; font-size: 15px; color: var(--ink-muted); }
+
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
