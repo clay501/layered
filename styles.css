@@ -2291,3 +2291,8 @@ main .who-copy .v2-h2 { max-width: none; font-size: min(var(--h2-v2), calc((100v
 
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
+
+/* Buttons: two looks only. Black is the main action, outlined is the second one. Same size everywhere. */
+.btn-v5-rose, .button-rose, .next-card-btn.next-card-btn-rose { background: var(--ink); color: var(--surface); }
+.btn-v5-rose:hover, .button-rose:hover, .button-rose:focus-visible, .next-card-btn.next-card-btn-rose:hover, .next-card-btn.next-card-btn-rose:focus-visible { background: #45423e; color: var(--surface); }
+.hero-actions-v5 .btn-v5 { min-height: 52px; padding: 0 24px; font-size: 16px; }
