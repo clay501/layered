@@ -2162,7 +2162,8 @@ main > .where-now .where-now-head .v2-body {
   .hero-info { margin-right: 0; }
 }
 @media (min-width: 1001px) { /* desktop: quieter type, so the headline and buttons don't shout */
-  .hero-info { margin-right: 11vw; } /* keeps the two sides about as close as before */
+  .hero-row { justify-content: center; gap: clamp(56px, 6.5vw, 120px); } /* headline and details sit together as one centered group */
+  .hero-info { margin-right: 0; }
   .hero.hero-layers h1 { font-size: clamp(42px, 4.2vw, 80px); }
   .hero-what { font-size: clamp(20px, 1.7vw, 32px); }
   .hero-info .hero-where { margin-top: 12px; font-size: 17px; }
@@ -2266,7 +2267,7 @@ main > .v2-section.privacy::before { display: none; }
 /* Who we serve: what we help with, bulleted in two columns with painted dots */
 .who-help { order: 5; margin-top: 26px; max-width: 62ch; }
 .who-help-title { margin: 0; font-size: var(--text-v2); line-height: 1.5; font-weight: 800; }
-.who-help-list { list-style: none; margin: 10px 0 0; padding: 0; columns: 2; column-gap: 28px; font-size: var(--text-v2); line-height: 1.5; }
+.who-help-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-auto-flow: column; grid-template: repeat(5, auto) / repeat(2, minmax(0, 1fr)); column-gap: 28px; font-size: var(--text-v2); line-height: 1.5; }
 .who-help-list li { position: relative; padding: 5px 0 5px 28px; break-inside: avoid; }
 .who-help-list li::before {
   content: ""; position: absolute; left: 0; top: calc(5px + 0.75em - 4px); width: 18px; height: 8px; background: var(--slate);
