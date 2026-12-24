@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://layered.health/</loc></url>
+  <url><loc>https://layered.health/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://layered.health/about</loc></url>
-  <url><loc>https://layered.health/what-we-offer</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://layered.health/blog</loc></url>
-  <url><loc>https://layered.health/blog/lgbtq-affirming-therapy</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/relationship-therapy</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/attachment-styles-therapy</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/neurodivergent-affirming-therapy</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/ocd-support-alongside-erp</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/therapy-for-shame</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/layered-identities</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/cultural-humility-in-therapy</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://layered.health/blog/what-is-psychodynamic-therapy</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://layered.health/privacy</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://layered.health/what-we-offer/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://layered.health/blog/</loc></url>
+  <url><loc>https://layered.health/blog/lgbtq-affirming-therapy/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://layered.health/blog/relationship-therapy/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://layered.health/blog/attachment-styles-therapy/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://layered.health/blog/neurodivergent-affirming-therapy/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://layered.health/blog/ocd-support-alongside-erp/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://layered.health/blog/therapy-for-shame/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://layered.health/blog/layered-identities/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://layered.health/blog/cultural-humility-in-therapy/</loc><lastmod>2026-10-16</lastmod></url>
+  <url><loc>https://layered.health/blog/what-is-psychodynamic-therapy/</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://layered.health/privacy/</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
