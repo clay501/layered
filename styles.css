@@ -2010,7 +2010,7 @@ main > .where-now .where-now-head .v2-body {
 .next-card-actions { display: flex; flex-wrap: wrap; gap: 12px 14px; }
 .next-card-btn-quiet.next-card-btn-out::after { content: "↗"; transform: none; }
 .next-card-copy .next-card-note { margin-top: 6px; color: var(--ink-muted); font-size: 0.92rem; }
-.next-card-copy .next-card-read { margin-top: 14px; font-size: 0.95rem; }
+.next-card-read { margin: 0; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
 /* Location cards: more room above the buttons and below them */
 .loc-card { padding-bottom: clamp(32px, 3.8vw, 52px); }
 .loc-actions { padding-top: clamp(32px, 3.2vw, 44px); }
@@ -2287,6 +2287,18 @@ main .who-copy .v2-h2 { max-width: none; font-size: min(var(--h2-v2), calc((100v
   .where-now-grid { row-gap: 0; }
   main > .where-now .loc-card { display: grid; grid-row: span 7; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-items: start; }
   main > .where-now .loc-actions { align-self: end; }
+}
+
+/* Stay in touch cards: more room inside, "Read while you wait" under the buttons, both button rows level */
+.next-card { padding-top: clamp(30px, 3.4vw, 46px); padding-bottom: clamp(32px, 3.6vw, 50px); }
+.next-card-copy p + p { margin-top: 14px; }
+.next-card-read { margin-top: 4px; }
+@media (min-width: 721px) {
+  .next-cards { row-gap: 0; }
+  .next-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-items: start; }
+  .next-card-copy { margin-top: 20px; }
+  .next-card-actions { margin-top: clamp(32px, 3vw, 44px); }
+  .next-card-read { margin-top: 24px; }
 }
 
 /* Print and forced colors keep the menu readable without the painted strokes */
