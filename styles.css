@@ -2283,6 +2283,11 @@ main .who-copy .v2-h2 { max-width: none; font-size: min(var(--h2-v2), calc((100v
 .who-copy .v2-h2 span { display: block; white-space: nowrap; }
 
 .loc-title { text-wrap: balance; }
+@media (min-width: 861px) { /* side by side: every row of the two cards starts and ends on the same line */
+  .where-now-grid { row-gap: 0; }
+  main > .where-now .loc-card { display: grid; grid-row: span 7; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-items: start; }
+  main > .where-now .loc-actions { align-self: end; }
+}
 
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
