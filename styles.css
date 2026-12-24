@@ -2161,6 +2161,14 @@ main > .where-now .where-now-head .v2-body {
   .hero.hero-layers h1 { font-size: clamp(28px, 10vw, 78px); }
   .hero-info { margin-right: 0; }
 }
+@media (min-width: 1001px) { /* desktop: quieter type, so the headline and buttons don't shout */
+  .hero-info { margin-right: 11vw; } /* keeps the two sides about as close as before */
+  .hero.hero-layers h1 { font-size: clamp(42px, 4.2vw, 80px); }
+  .hero-what { font-size: clamp(20px, 1.7vw, 32px); }
+  .hero-info .hero-where { margin-top: 12px; font-size: 17px; }
+  .hero-actions-v5 { gap: 12px; margin-top: 24px; }
+  .hero-actions-v5 .btn-v5 { min-height: 50px; padding: 0 26px; font-size: 16px; }
+}
 @media (max-width: 480px) { .hero-what { white-space: normal; } .hero-what span:first-child { max-width: 10.5em; } .hero-what span:last-child { white-space: nowrap; } }
 
 /* Sections and footer: wavy top edges in place of rounded sheets */
