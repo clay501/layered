@@ -2278,6 +2278,10 @@ main > .v2-section.privacy::before { display: none; }
 .who-help-list li:nth-child(3n)::before { background: var(--sage); }
 @media (max-width: 400px) { .who-help-list { column-gap: 14px; } .who-help-list li { padding-left: 25px; } }
 
+/* Who we serve headline: always these three lines */
+main .who-copy .v2-h2 { max-width: none; font-size: min(var(--h2-v2), calc((100vw - 2 * var(--gutter)) / 14.8)); } /* the longest line always fits, down to small phones */
+.who-copy .v2-h2 span { display: block; white-space: nowrap; }
+
 .loc-title { text-wrap: balance; }
 
 /* Print and forced colors keep the menu readable without the painted strokes */
