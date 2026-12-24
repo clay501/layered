@@ -2289,17 +2289,14 @@ main .who-copy .v2-h2 { max-width: none; font-size: min(var(--h2-v2), calc((100v
   main > .where-now .loc-actions { align-self: end; }
 }
 
-/* Stay in touch cards: more room inside, "Read while you wait" under the buttons, both button rows level */
-.next-card { padding-top: clamp(30px, 3.4vw, 46px); padding-bottom: clamp(32px, 3.6vw, 50px); }
-.next-card-copy p + p { margin-top: 14px; }
-.next-card-read { margin-top: 4px; }
-@media (min-width: 721px) {
-  .next-cards { row-gap: 0; }
-  .next-card { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; justify-items: start; align-items: start; }
-  .next-card-copy { margin-top: 20px; }
-  .next-card-actions { margin-top: clamp(32px, 3vw, 44px); }
-  .next-card-read { margin-top: 24px; }
-}
+/* Stay in touch cards: the space left over is shared equally between the blocks, so each card is evenly
+   spaced and both finish at the same depth. --step is the smallest gap allowed. */
+.next-card { --step: clamp(20px, 2vw, 28px); display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 0; padding-top: clamp(28px, 3vw, 42px); padding-bottom: clamp(28px, 3vw, 42px); }
+.next-card-copy { display: contents; }
+.next-card::before { margin-bottom: 16px; }
+.next-card .next-card-copy > p, .next-card-cost, .next-card .next-card-actions, .next-card .next-card-read { margin: auto 0 0; padding-top: var(--step); }
+.next-card-cost .next-card-sub { margin: 0; }
+.next-card-cost p { margin: 4px 0 0; }
 
 /* Print and forced colors keep the menu readable without the painted strokes */
 @media (forced-colors: active) { .site-nav .nav-link { text-decoration: underline; } }
