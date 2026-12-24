@@ -2267,8 +2267,9 @@ main > .v2-section.privacy::before { display: none; }
 /* Who we serve: what we help with, bulleted in two columns with painted dots */
 .who-help { order: 5; margin-top: 26px; max-width: 62ch; }
 .who-help-title { margin: 0; font-size: var(--text-v2); line-height: 1.5; font-weight: 800; }
-.who-help-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-auto-flow: column; grid-template: repeat(5, auto) / repeat(2, minmax(0, 1fr)); column-gap: 28px; font-size: var(--text-v2); line-height: 1.5; }
+.who-help-list { list-style: none; margin: 10px 0 0; padding: 0; columns: 2; column-gap: 28px; font-size: var(--text-v2); line-height: 1.5; }
 .who-help-list li { position: relative; padding: 5px 0 5px 28px; break-inside: avoid; }
+.who-help-list li:nth-child(6) { break-before: column; } /* always five and five */
 .who-help-list li::before {
   content: ""; position: absolute; left: 0; top: calc(5px + 0.75em - 4px); width: 18px; height: 8px; background: var(--slate);
   -webkit-mask: var(--stroke) center / 100% 100% no-repeat; mask: var(--stroke) center / 100% 100% no-repeat;
