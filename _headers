@@ -1,0 +1,4 @@
+# Intake page: keep it out of search, and stop Cloudflare from adding its analytics script (no-transform)
+/new-clients/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

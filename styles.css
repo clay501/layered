@@ -2308,3 +2308,21 @@ main .who-copy .v2-h2 { max-width: none; font-size: min(var(--h2-v2), calc((100v
 .btn-v5-line { box-shadow: inset 0 0 0 2px var(--rose); }
 .next-card-btn-quiet:not(.next-card-btn-rose) { border-color: var(--rose); }
 .btn-v5-line:hover, .btn-v5-line:focus-visible, .next-card-btn-quiet:not(.next-card-btn-rose):hover, .next-card-btn-quiet:not(.next-card-btn-rose):focus-visible { background: var(--rose); border-color: var(--rose); color: var(--ink); }
+
+/* ---------- New clients page: intake form and booking calendars ---------- */
+.intake-crisis { max-width: 62ch; margin: 24px 0 0; padding: 16px 20px; border-radius: var(--radius-md); background: var(--surface-raised); font-size: 1rem; line-height: 1.6; }
+.page-new-clients main > .intake-form { background: var(--surface); padding-bottom: calc(clamp(48px, 6vw, 88px) + var(--sheet-r)); }
+.page-new-clients main > .intake-book { background: var(--tint-rose); }
+.page-new-clients .v2-body { max-width: 62ch; }
+.page-new-clients main .v2-h2 { max-width: none; }
+.intake-frame, .book-frame { display: block; width: 100%; border: 0; border-radius: var(--radius-md); background: #fff; }
+.intake-frame { max-width: 760px; height: 1000px; margin: 28px auto 0; scroll-margin-top: 100px; }
+.page-new-clients .next-cards { margin-top: 28px; }
+.page-new-clients .next-card-btn::after { content: "↓"; }
+.book-panel { margin-top: 28px; scroll-margin-top: 110px; }
+.book-panel-title { margin: 0 0 14px; font-family: var(--font-display); font-weight: 900; font-size: clamp(1.1rem, 1.6vw, 1.4rem); line-height: 1.2; }
+.book-panel-title:focus { outline: none; }
+.book-frame { height: 760px; }
+.book-notes { max-width: 68ch; margin-top: 28px; }
+.book-notes p { margin: 14px 0 0; font-size: 1rem; line-height: 1.65; }
+@media (max-width: 700px) { .book-frame { height: 900px; } }
